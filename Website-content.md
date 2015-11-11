@@ -17,7 +17,7 @@ In the fall of 2015, a gang of gaming nerds living in the rural woods of middle 
 
 # Social Media connections
 * _Kickstarter for monetization just before release_
-* _Patreon for recurring monetization_
+* _Patreon for recurring monetization from supporters with release of new content to existing projects_
 * _Youtube for trailers_
 * _Twitter for update feed_
 * _Facebook for Personal stories_
