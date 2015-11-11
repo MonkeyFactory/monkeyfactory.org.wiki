@@ -2,17 +2,17 @@
 In the fall of 2015, a gang of gaming nerds living in the rural woods of middle Sweden decided to form an organization to release their inner monkeys and passion for gaming to create games for your enjoyment.
 
 # The Monkey Crew
-* **Linus**
+* **Linus**<br>
   _Presentation text_
-* **Magnus**
+* **Magnus**<br>
   _Presentation text_
 * **Nicklas W Bjurman**<br>
   _To hot to trot, this monkey has been programming games and apps ever since his early days in middle school._
-* **Niklas**
+* **Niklas**<br>
   _Presentation text_
-* **Robin**
+* **Robin**<br>
   _Presentation text_
-* **Simon**
+* **Simon**<br>
   _Presentation text_
 
 # Social Media connections
