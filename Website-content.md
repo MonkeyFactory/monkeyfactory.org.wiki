@@ -7,7 +7,7 @@ In the fall of 2015, a gang of gaming nerds living in the rural woods of middle 
 * **Magnus**<br>
   _Presentation text_
 * **Nicklas W Bjurman**<br>
-  _To hot to trot, this monkey has been programming games and apps ever since his early days in middle school._
+  _To hot to trot, this monkey has been programming games and apps ever since his early days in banana school._
 * **Niklas**<br>
   _He lives in the terminal and turns bananas to code. Don't let the confused expression fool you, this is a top monkey with a dry sense of humor!_
 * **Robin**<br>
