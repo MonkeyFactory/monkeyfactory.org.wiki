@@ -7,7 +7,7 @@ In the fall of 2015, a gang of gaming nerds living in the rural woods of middle 
   _Presentation text_
 ## Magnus
   _Presentation text_
-## Nicklas
+## Nicklas W Bjurman
   _Programmer_
 ## Niklas
   _Presentation text_
