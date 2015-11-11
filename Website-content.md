@@ -16,10 +16,10 @@ In the fall of 2015, a gang of gaming nerds living in the rural woods of middle 
   _Presentation text_
 
 # Social Media connections
-_Kickstarter for monetization just before release_
-_Patreon for recurring monetization_
-_Youtube for trailers_
-_Twitter for update feed_
-_Facebook for Personal stories_
+* _Kickstarter for monetization just before release_
+* _Patreon for recurring monetization_
+* _Youtube for trailers_
+* _Twitter for update feed_
+* _Facebook for Personal stories_
 
 
