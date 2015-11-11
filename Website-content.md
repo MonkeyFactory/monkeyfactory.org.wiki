@@ -6,7 +6,7 @@ In the fall of 2015, a gang of gaming nerds living in the rural woods of middle 
   _Presentation text_
 * **Magnus**
   _Presentation text_
-* **Nicklas W Bjurman**
+* **Nicklas W Bjurman**<br>
   _To hot to trot, this monkey has been programming games and apps ever since his early days in middle school._
 * **Niklas**
   _Presentation text_
